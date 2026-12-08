@@ -2,6 +2,12 @@
 
 A simple Tic Tac Toe game built using HTML, CSS, and JavaScript. This project demonstrates fundamental JavaScript concepts such as DOM manipulation, event handling, game logic, and state management.
 
+# tic tac toe 
+
+<badge>Live Demo</badge>
+
+**[Click Here to View Live Project](inspiring-raindrop-57c4cf.netlify.app)**
+
 ## Features
 
 - Two-player gameplay
